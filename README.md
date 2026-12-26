@@ -23,7 +23,7 @@ I mainly build with **HTML, CSS & JavaScript**, while also working with modern w
 
 ## 🚀 Featured Project
 
-### 🔨 [ToolsBoXMachine](<https://github.com/RackRunner1/ToolsBoXMachine>)
+### 🔨 [ToolsBoXMachine](<https://github.com/ToolsBoXCompany/ToolsBoXMachine>)
 
 A collection of useful everyday tools designed with a strong focus on **privacy and browser-based usage**.
 
@@ -36,7 +36,7 @@ A collection of useful everyday tools designed with a strong focus on **privacy 
 
 ---
 
-### 🐧 [ToolsBoXApp (TBXA)](https://github.com/RackRunner1/ToolsBoXApp)
+### 🐧 [ToolsBoXApp (TBXA)](https://github.com/ToolsBoXCompany/ToolsBoXApp)
 
 A Linux desktop application designed to run **ToolsBoXMachine (TBXM)** locally, with a strong focus on **privacy, offline usage, and accessibility**.
 
@@ -47,11 +47,11 @@ A Linux desktop application designed to run **ToolsBoXMachine (TBXM)** locally, 
 - 🧩 Integrates web-based tools into a standalone application
 - 🛠️ Designed to run locally without requiring an online connection
 
-**Based on:** [ToolsBoXMachine (TBXM)](https://github.com/RackRunner1/ToolsBoXMachine)
+**Based on:** [ToolsBoXMachine (TBXM)](https://github.com/ToolsBoXCompany/ToolsBoXMachine)
 
 ---
 
-### 🌐 [ToolsBoXWeb](https://github.com/RackRunner1/ToolsBoXWeb)
+### 🌐 [ToolsBoXWeb](https://github.com/ToolsBoXCompany/ToolsBoXWeb)
 
 A small Go HTTP server that serves the static website of **ToolsBoXMachine (TBXM)**, with a strong focus on **privacy**, **security**, and **simplicity**.
 
@@ -62,7 +62,7 @@ A small Go HTTP server that serves the static website of **ToolsBoXMachine (TBXM
 - ⚡ Built-in HTTP cache policy and security headers
 - ⚙️ Configuration through environment variables
 
-**Serves:** [ToolsBoXMachine (TBXM)](https://github.com/RackRunner1/ToolsBoXMachine)
+**Serves:** [ToolsBoXMachine (TBXM)](https://github.com/ToolsBoXCompany/ToolsBoXMachine)
 
 ---
 
