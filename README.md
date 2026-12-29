@@ -66,6 +66,18 @@ A small Go HTTP server that serves the static website of **ToolsBoXMachine (TBXM
 
 ---
 
+### 🐳 [ToolsBoXDocker](https://github.com/ToolsBoXCompany/ToolsBoXDocker)
+
+A Docker-based project designed to simplify container management and deployment, with a focus on **simplicity, reliability, and self-hosted infrastructure**.
+
+- 🐳 Docker-based container management
+- ⚙️ Simplifies container deployment and management
+- 🖥️ Designed for self-hosted environments
+- 🔒 Focused on reliability and simplicity
+- 🛠️ Built for infrastructure and server administration
+
+---
+
 ## 🎯 Interests
 - 🌐 Web development
 - 🔐 Privacy & digital freedom
